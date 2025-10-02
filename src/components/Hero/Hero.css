@@ -1,0 +1,99 @@
+/* ===== Hero Section ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #6fae6f, #d0f0c0); /* سبز خنثی */
+  padding: 2rem;
+}
+
+/* بک‌گراند خطوط انیمیشنی */
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hero-line {
+  position: absolute;
+  width: 200%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.15);
+  animation: slide 6s linear infinite;
+}
+
+.hero-line.line1 { top: 25%; animation-delay: 0s; }
+.hero-line.line2 { top: 50%; animation-delay: 2s; }
+.hero-line.line3 { top: 75%; animation-delay: 4s; }
+
+@keyframes slide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* محتوا وسط صفحه */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  z-index: 10;
+  animation: fadeInUp 1.2s ease-out;
+}
+
+/* Avatar */
+.hero-avatar {
+  width: 250px !important; /* بزرگ‌تر شد */
+  height: 250px !important;
+  border: 4px solid #fff !important;
+  border-radius: 50% !important;
+  margin-bottom: 2rem !important; /* فاصله بیشتر از متن */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25) !important;
+   object-fit: cover !important;       /* تصویر پر شود و تناسب دایره رعایت شود */
+  object-position: center !important; /* تصویر دقیقاً وسط دایره */
+}
+
+/* عنوان و متن */
+.hero-title {
+  font-weight: 700 !important;
+  font-size: 2.5rem !important;
+  margin-bottom: 0.75rem !important;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 2rem !important;  /* فاصله مناسب تا دکمه */
+  opacity: 0.85;
+}
+
+/* دکمه مدرن */
+.hero-button-modern {
+  text-transform: none !important;
+  padding: 0.85rem 2.5rem !important;
+  font-size: 1rem !important;
+  border-radius: 12px !important;
+  font-weight: 600;
+  background: linear-gradient(135deg, #6fae6f, #4f9b4f);
+  color: #fff !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  margin-top: 1rem; /* فاصله از متن بالایی */
+}
+
+.hero-button-modern:hover {
+  background: linear-gradient(135deg, #4f9b4f, #3f813f);
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+/* انیمیشن ورود */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(50px); }
+  100% { opacity: 1; transform: translateY(0); }
+}

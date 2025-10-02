@@ -1,0 +1,35 @@
+{
+  "hero": {
+    "title": "Hi, I’m Mohammadreza Chaghomi",
+    "desc": "Front-End Developer & UI/UX Enthusiast"
+  },
+  "about": {
+    "title": "About Me",
+    "name": "Mohammadreza Chaghomi",
+    "bioShort": "I’m Mohammadreza Chaghomi, a Front-End developer and design enthusiast studying at an International University. I specialize in creating modern, responsive, and user-friendly web applications with a focus on performance and accessibility."
+  },
+  "services": {
+    "title": "My Services",
+    "items": [
+      {
+        "title": "Web Development",
+        "desc": "Building fast, responsive, and modern websites using the latest technologies."
+      },
+      {
+        "title": "UI/UX Design",
+        "desc": "Designing clean, accessible, and user-friendly interfaces that improve user experience."
+      },
+      {
+        "title": "Consulting",
+        "desc": "Providing technical guidance and design insights to help teams deliver high-quality products."
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects"
+  },
+  "contact": {
+    "title": "Contact Me"
+  },
+  "footer": "© 2025 Mohammadreza Chaghomi. All rights reserved."
+}

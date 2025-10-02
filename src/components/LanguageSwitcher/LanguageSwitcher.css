@@ -1,0 +1,61 @@
+.language-switcher {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 60px;
+  height: 35px;
+  border-radius: 25px;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  z-index: 9999;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* حالت رنگ‌ها بر اساس بک‌گراند */
+.language-switcher.light-bg {
+  background: #ffffff;
+  color: #4f9b4f; /* سبز خنثی */
+}
+
+.language-switcher.dark-bg {
+  background: #4f9b4f; /* سبز خنثی */
+  color: #ffffff;
+}
+
+/* هاور */
+.language-switcher:hover {
+  transform: scale(1.1);
+}
+
+/* متن‌ها */
+.language-switcher span {
+  position: absolute;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.current-lang.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.current-lang.hide {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+.other-lang.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.other-lang.hide {
+  transform: translateY(100%);
+  opacity: 0;
+}
