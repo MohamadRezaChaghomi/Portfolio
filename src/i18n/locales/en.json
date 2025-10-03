@@ -1,0 +1,45 @@
+{
+  "heroTitle": "Hi, I’m Mohammadreza Chaghomi",
+  "heroDesc": "Front-End Developer & UI/UX Enthusiast",
+  "aboutTitle": "About Me",
+  "aboutText": "I’m Mohammadreza Chaghomi, a Front-End developer and design enthusiast studying at an International University. I specialize in creating modern, responsive, and user-friendly web applications with a focus on performance and accessibility.",
+  "servicesTitle": "My Services",
+  "services": [
+    { 
+      "title": "Web Development", 
+      "desc": "Building fast, responsive, and modern websites using the latest technologies." 
+    },
+    { 
+      "title": "UI/UX Design", 
+      "desc": "Designing clean, accessible, and user-friendly interfaces that improve user experience." 
+    },
+    { 
+      "title": "Consulting", 
+      "desc": "Providing technical guidance and design insights to help teams deliver high-quality products." 
+    }
+  ],
+  "projectsTitle": "Projects",
+  "viewProject": "View Project",
+  "projects": [
+    {
+      "title": "iPhone-Style Calculator",
+      "desc": "A modern web calculator inspired by the iPhone design, built with a clean and responsive interface."
+    },
+    {
+      "title": "Unit Conversion Tool",
+      "desc": "A simple and fast tool for converting units like meters to centimeters with an intuitive design."
+    },
+    {
+      "title": "Hotel Reservation Platform",
+      "desc": "A booking web application suitable for hotels and businesses where customers need to make reservations."
+    },
+    {
+      "title": "Pastry Shop E-commerce",
+      "desc": "An online store tailored for pastry shops, offering a smooth shopping experience for bakery products."
+    }
+  ],
+  "contactText": "Tell me about your next project, share your ideas and needs with me",
+  "contactCall": "Call Me",
+  "contactTelegram": "Telegram",
+  "footer": "© 2025 Mohammadreza Chaghomi. All rights reserved."
+}

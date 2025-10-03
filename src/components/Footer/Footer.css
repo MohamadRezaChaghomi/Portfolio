@@ -1,0 +1,45 @@
+.footer {
+  background: #1f2937;
+  color: #fff;
+  padding: 2.5rem 1rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-text {
+  opacity: 0.8;
+  font-size: 0.95rem;
+}
+
+/* آیکون‌ها */
+.footer-icons .icon-btn {
+  background: #374151; /* دایره تیره برای آیکون */
+  color: #fff;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.footer-icons .icon-btn:hover {
+  background: #6fae6f; /* سبز تم سایت */
+  transform: translateY(-4px) scale(1.1);
+  color: #fff;
+}
+
+/* ریسپانسیو موبایل */
+@media (max-width: 600px) {
+  .footer-container {
+    flex-direction: column;
+  }
+}

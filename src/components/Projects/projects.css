@@ -1,0 +1,87 @@
+/* =========================
+   PROJECTS
+========================= */
+#projects { 
+  background:#fff !important; 
+  text-align:center !important; 
+  padding:6rem 2rem !important;
+}
+
+#projects h2 {
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 2rem !important;
+  color: #222 !important;
+}
+
+/* Grid ریسپانسیو */
+#projects .grid { 
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important; 
+  gap: 2rem !important;
+  margin-top: 2rem !important;
+}
+
+.project-card {
+  background: #fafafa !important;  
+  border-radius: 14px !important; 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06) !important;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s;
+  width: 100%;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+.project-img {
+  width: 100% !important;
+  height: 160px !important;
+  object-fit: cover !important;
+}
+
+.project-body {
+  padding: 1.5rem !important;
+  flex-grow: 1 !important;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.project-title {
+  font-size: 1.25rem !important;
+  font-weight: 600 !important;
+  margin-bottom: 0.75rem !important;
+  color:#222 !important; 
+  text-align: center !important;
+}
+
+.project-desc {
+  font-size: 1rem;
+  color:#555 !important;
+  flex-grow: 1;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+/* دکمه پروژه */
+.project-btn {
+  display: inline-block;
+  background: var(--primary-color) !important;
+  color: #fff;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: 10px !important;
+  text-align: center !important;
+  transition: all 0.3s !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1) !important;
+}
+
+.project-btn:hover {
+  background: #4d8f4d !important;
+  transform: translateY(-2px);
+}

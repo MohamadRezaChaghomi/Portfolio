@@ -7,45 +7,33 @@ import Avatar from "@mui/material/Avatar";
 import "./Hero.css";
 
 const Hero = () => {
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
   const lang = i18n.language;
 
   const handleScroll = () => {
     const element = document.getElementById("projects");
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
+    if (element) element.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
   return (
     <Box className="hero" id="hero">
-      {/* بک‌گراند مدرن خطوط */}
       <Box className="hero-background">
         <Box className="hero-line line1" />
         <Box className="hero-line line2" />
         <Box className="hero-line line3" />
       </Box>
-
-      {/* محتوا وسط صفحه */}
       <Box className="hero-content">
         <Avatar
           className="hero-avatar"
           src="/avatar.jpg"
-          alt="Mohammadreza Chaghami"
+          alt="Mohammadreza Chaghomi"
         />
-
         <Typography variant="h3" component="h1" className="hero-title">
-          {lang === "fa"
-            ? "سلام، من محمدرضا چاقمی هستم"
-            : "Hello, I'm Mohammadreza Chaghami"}
+          {t("heroTitle")}
         </Typography>
-
         <Typography variant="h5" component="p" className="hero-subtitle">
-          {lang === "fa"
-            ? "توسعه‌دهنده فرانت‌اند و علاقه‌مند به طراحی رابط کاربری"
-            : "Frontend Developer & UI Enthusiast"}
+          {t("heroDesc")}
         </Typography>
-
         <Button
           className="hero-button hero-button-modern"
           onClick={handleScroll}

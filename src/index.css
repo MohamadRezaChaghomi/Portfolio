@@ -15,3 +15,55 @@ main {
 html {
   scroll-behavior: smooth;
 }
+
+پ/* =======================
+   Variables & Reset
+======================= */
+:root {
+  --primary-color: #0077ff;     /* آبی اصلی */
+  --secondary-color: #6fae6f;   /* سبز خنثی */
+  --accent-color: #ff9900;      /* رنگ جزئیات */
+  --bg-color: #f5f8ff;          /* پس‌زمینه کلی */
+  --text-color: #222;            /* متن تیره */
+  --text-light: #444;            /* متن ثانویه */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: var(--text-color);
+  transition: color 0.3s;
+}
+
+a:hover { color: var(--primary-color); }
+
+button { cursor: pointer; }
+
+/* Containers */
+section {
+  padding: 6rem 2rem;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Headings */
+h1,h2,h3,h4 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
